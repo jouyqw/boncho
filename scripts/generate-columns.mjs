@@ -124,6 +124,7 @@ ${specialEditorial ? '<link rel="preconnect" href="https://fonts.googleapis.com"
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(c.title)}"><meta name="twitter:description" content="${esc(c.description)}">
 <style>${STYLE}</style>
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
+<script src="https://cg.aubcompany.com/cg.js" data-site="boncho" async></script>
 </head><body class="${specialEditorial ? 'special-editorial' : ''}">
 <header class="top"><div class="wrap"><a class="brand" href="/">${brand} · 건강 칼럼</a><a class="cta" href="/column/">칼럼 전체보기 →</a></div></header>
 <main class="page"><div class="wrap">
@@ -159,6 +160,7 @@ function boardHtml(cols) {
 <link rel="canonical" href="${site}/column/">
 <meta property="og:type" content="website"><meta property="og:title" content="본초죽염 건강 칼럼"><meta property="og:description" content="소금·죽염·생활 건강 정보 칼럼"><meta property="og:url" content="${site}/column/">
 <style>${STYLE}</style>
+<script src="https://cg.aubcompany.com/cg.js" data-site="boncho" async></script>
 </head><body>
 <header class="top"><div class="wrap"><a class="brand" href="/">${brand} · 건강 칼럼</a><a class="cta" href="/">홈으로 →</a></div></header>
 <main class="page"><div class="wrap">
